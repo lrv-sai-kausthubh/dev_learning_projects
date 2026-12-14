@@ -4,7 +4,7 @@ const tab_btn = document.getElementById("tab-btn");
 const delete_btn = document.getElementById("delete-btn");
 const UlEl = document.getElementById("ul-el");
 
-// Safely load saved leads from localStorage (resets if invalid JSON is found)
+// load saved leads from localStorage (resets if invalid JSON is found)
 let leads = [];
 try {
     const savedLeads = JSON.parse(localStorage.getItem("leads"));
